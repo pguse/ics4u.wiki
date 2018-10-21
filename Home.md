@@ -9,7 +9,7 @@
 
 ### Exercises
 * [Input-Output](https://github.com/pguse/ics4u/tree/master/exercises/00-input-output)
-* Working with Numbers
+* [Working with Numbers](https://github.com/pguse/ics4u/tree/master/exercises/01-working-with-numbers)
 
 ## Resources
 
