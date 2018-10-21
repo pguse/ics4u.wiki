@@ -1,4 +1,4 @@
-<img align="left" src="https://github.com/pguse/ics3u/blob/master/crest.png">
+<img align="left" src="https://github.com/pguse/ics4u/blob/master/crest.png">
 
 ## Albert College Mathematics and Computer Studies
 ### Grade 12 Computer Science ~ ICS4U              
