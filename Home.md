@@ -8,7 +8,7 @@
 ## Assignments
 
 ### Exercises
-* Input-Output
+* [Input-Output](https://github.com/pguse/ics4u/tree/master/exercises/00-input-output)
 * Working with Numbers
 
 ## Resources
