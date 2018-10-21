@@ -7,6 +7,10 @@
 
 ## Assignments
 
+### Exercises
+* Input-Output
+* Working with Numbers
+
 ## Resources
 
 * [.Net Core SDK](https://www.microsoft.com/net/download)
