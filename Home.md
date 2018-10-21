@@ -2,7 +2,7 @@
 
 ## Course Information
 
-* Course Overview
+* [Course Overview](https://github.com/pguse/ics4u/wiki/Course-Overview)
 * Learning Goals
 
 ## Assignments
