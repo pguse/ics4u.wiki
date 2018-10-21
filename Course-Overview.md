@@ -1,6 +1,9 @@
-## Albert College Mathematics and Computer Studies Department 
+<img align="left" src="https://github.com/pguse/ics3u/blob/master/crest.png">
+
+## Albert College Mathematics and Computer Studies
 ### Grade 12 Computer Science ~ ICS4U              
 
+<br>
 
 ### TEACHER:
 *	Mr. P. Guse,  B.Sc., M.Sc., B.Ed., OCT
