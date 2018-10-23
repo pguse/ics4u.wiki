@@ -11,7 +11,7 @@
 * [Input-Output](https://github.com/pguse/ics4u/tree/master/exercises/00-input-output)
 * [Working with Numbers](https://github.com/pguse/ics4u/tree/master/exercises/01-working-with-numbers)
 * [Branches and Loops](https://github.com/pguse/ics4u/tree/master/exercises/02-branches-loops)
-* [Arrays] (https://github.com/pguse/ics4u/tree/master/exercises/03-arrays)
+* [Arrays](https://github.com/pguse/ics4u/tree/master/exercises/03-arrays)
 
 ## Resources
 
