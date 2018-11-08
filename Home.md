@@ -14,6 +14,9 @@
 * [Arrays](https://github.com/pguse/ics4u/tree/master/exercises/03-arrays)
 * [Functions](https://github.com/pguse/ics4u/tree/master/exercises/04-functions)
 
+### Projects
+* [Tic-Tac-Toe - Individual](https://github.com/pguse/ics4u/tree/master/projects/TicTacToe)
+* [Connect 4 - Group](https://github.com/pguse/ics4u/tree/master/projects/Connect4)
 ## Resources
 
 * [.Net Core SDK](https://www.microsoft.com/net/download)
