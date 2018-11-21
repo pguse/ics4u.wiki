@@ -24,6 +24,7 @@
 * [Functions](https://github.com/pguse/ics4u/tree/master/exercises/04-functions)
 
 ### Projects
+* [Setting up GitHub](https://github.com/pguse/ics4u/tree/master/projects/00%20-%20%20Setting%20up%20Github)
 * [Tic-Tac-Toe - Individual](https://github.com/pguse/ics4u/tree/master/projects/01%20-%20TicTacToe)
 * [Connect 4 - Individual](https://github.com/pguse/ics4u/tree/master/projects/02%20-%20Connect4)
 ## Resources
