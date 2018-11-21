@@ -12,6 +12,7 @@
     - [Branches and Loops](https://docs.microsoft.com/en-us/dotnet/csharp/quick-starts/branches-and-loops)
 * [Single-dimensional Arrays in C#](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/arrays/single-dimensional-arrays)
 * [Multi-dimensional Arrays in C#](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/arrays/multidimensional-arrays)
+* [Classes and Structs](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/)
 
 ## Assignments
 
