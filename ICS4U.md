@@ -11,6 +11,7 @@
     - [Numbers in C#](https://docs.microsoft.com/en-us/dotnet/csharp/quick-starts/numbers-in-csharp)
     - [Branches and Loops](https://docs.microsoft.com/en-us/dotnet/csharp/quick-starts/branches-and-loops)
 * [Single-dimensional Arrays in C#](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/arrays/single-dimensional-arrays)
+* [Multi-dimensional Arrays in C#]()
 
 ## Assignments
 
