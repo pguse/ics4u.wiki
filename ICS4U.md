@@ -5,6 +5,12 @@
 * [Course Overview](https://github.com/pguse/ics4u/wiki/Course-Overview)
 * Learning Goals
 
+## Notes
+* C# Quickstarts
+    - [Hello World](https://docs.microsoft.com/en-us/dotnet/csharp/quick-starts/hello-world)
+    - [Numbers in C#](https://docs.microsoft.com/en-us/dotnet/csharp/quick-starts/numbers-in-csharp)
+    - [Branches and Loops](https://docs.microsoft.com/en-us/dotnet/csharp/quick-starts/branches-and-loops)
+
 ## Assignments
 
 ### Exercises
@@ -22,10 +28,6 @@
 * [.Net Core SDK](https://www.microsoft.com/net/download)
 * [Visual Studio Code](https://code.visualstudio.com/Download)
 * [Visual Studio](https://visualstudio.microsoft.com/vs/)
-* C# Quickstarts
-    - [Hello World](https://docs.microsoft.com/en-us/dotnet/csharp/quick-starts/hello-world)
-    - [Numbers in C#](https://docs.microsoft.com/en-us/dotnet/csharp/quick-starts/numbers-in-csharp)
-    - [Branches and Loops](https://docs.microsoft.com/en-us/dotnet/csharp/quick-starts/branches-and-loops)
 * [C# Programming Guide](http://moodle.albertcollege.ca/mod/url/view.php?id=14469)
 * [C# Documentation](http://moodle.albertcollege.ca/mod/url/view.php?id=14462)
 
