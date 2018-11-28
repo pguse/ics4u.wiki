@@ -34,5 +34,6 @@
 * [Visual Studio](https://visualstudio.microsoft.com/vs/)
 * [C# Programming Guide](http://moodle.albertcollege.ca/mod/url/view.php?id=14469)
 * [C# Documentation](http://moodle.albertcollege.ca/mod/url/view.php?id=14462)
+* [A C# Crash Course](http://rbwhitaker.wikidot.com/c-sharp-tutorials)
 
 
